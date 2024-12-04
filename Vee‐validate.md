@@ -8,7 +8,7 @@ Bevestig wachtwoord: Vereist veld, moet gelijk zijn aan het wachtwoord.
 Geboortedatum: Vereist veld, moet een geldige datum zijn (minimum leeftijd van 18 jaar).
 Akkoord met de voorwaarden: Vereist veld, de gebruiker moet akkoord gaan met de algemene voorwaarden.
 
-`
+```
 <template>
     <div>
         <h1>Registratie formulier</h1>
@@ -97,4 +97,4 @@ span{
     color: red;
 }
 </style>
-`
+```

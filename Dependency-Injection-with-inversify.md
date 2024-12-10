@@ -34,7 +34,7 @@ export class RockPlayList implements IPlaylist {
 ```
 
 Dan volgt de MusicPlayer:
-````
+```
 //src/MusicPlayer.ts
 // MusicPlayer.ts
 import { inject, injectable } from "inversify";

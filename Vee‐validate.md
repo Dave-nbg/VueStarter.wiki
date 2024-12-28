@@ -101,3 +101,20 @@ span{
 
 Extra for zipcodes:
     .matches(/^[a-z]{4}[0-9]{2}$/, 'License must be 4 lowercase letters followed by 2 digits')
+
+Extra for select:
+<template>
+    <label for="kilometrage"></label>
+    <Field as="select" id="kilometrage" name="kilometrage">
+        <option value="0 t/m 7500 KM">0 t/m 7500 KM</option>
+        <option value="7500 t/m 10000 KM" selected>7500 t/m 10000 KM</option>
+    </Field>
+    <ErrorMessage name="kilometrage"></ErrorMessage>
+</template>
+
+
+<script setup lang="ts">
+import { ErrorMessage, Field } from 'vee-validate';
+
+
+</script>

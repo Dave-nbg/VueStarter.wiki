@@ -98,3 +98,6 @@ span{
 }
 </style>
 ```
+
+Extra for zipcodes:
+    .matches(/^[a-z]{4}[0-9]{2}$/, 'License must be 4 lowercase letters followed by 2 digits')
